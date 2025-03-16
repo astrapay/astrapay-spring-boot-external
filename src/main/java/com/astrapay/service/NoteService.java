@@ -23,6 +23,7 @@ public class NoteService {
 
     private final NoteRepository noteRepository;
     private final NoteMapper noteMapper;
+
     public BaseResponse<Void> create(NoteRequestDto noteRequestDto) {
         log.info("Creating new note: {}", noteRequestDto);
         Note note = noteMapper.toEntity(noteRequestDto);
@@ -41,7 +42,6 @@ public class NoteService {
     public BaseResponse<Void> deleteNote(Long noteId) {
         Note note = noteRepository.findById(noteId)
                 .orElseThrow(() -> new NoteException(ErrorCode.NOTE_NOT_FOUND, "Note with ID " + noteId + " not found"));
-
         try {
             noteRepository.delete(note);
             return BaseResponse.ok("Note deleted successfully", null);
