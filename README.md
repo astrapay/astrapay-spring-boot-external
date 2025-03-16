@@ -42,4 +42,13 @@ spring.jpa.show-sql=true
 
 3. Delete note by id ![note - delete](https://github.com/user-attachments/assets/01624d6a-c951-46dc-9186-ed25803bdb3b)
 
+4. Error bad request create note : ![image](https://github.com/user-attachments/assets/2b1b0bab-5d9a-4fe0-9e4f-dd9eed84caf3)
+
+5. Emtpy content get all notes : ![image](https://github.com/user-attachments/assets/a69c387a-0bb0-4c7f-8e04-139049183f7c)
+
+6. Error 404 id not found delete note: ![image](https://github.com/user-attachments/assets/61421919-858b-46de-9390-f30acaa83e21)
+
+
+
+
 
