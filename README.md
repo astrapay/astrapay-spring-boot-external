@@ -36,5 +36,8 @@ spring.jpa.show-sql=true
 ```
 
 ## Screenshot Request Response API :
-1. ![note - create](https://github.com/user-attachments/assets/e255f2ef-6fc9-4b35-b321-dad956a78336)
+1. Create note ![note - create](https://github.com/user-attachments/assets/e255f2ef-6fc9-4b35-b321-dad956a78336)
+2. Get All Notes ![note - get all](https://github.com/user-attachments/assets/3032e63f-4d23-4843-9c28-2483ddd37529)
+3. Delete note by id ![note - delete](https://github.com/user-attachments/assets/01624d6a-c951-46dc-9186-ed25803bdb3b)
+
 
