@@ -35,6 +35,3 @@ spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
 spring.jpa.show-sql=true
 ```
 
-## 📄 Lisensi
-Proyek ini menggunakan lisensi MIT. Anda bebas menggunakannya sesuai kebutuhan.
-
