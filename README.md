@@ -48,6 +48,9 @@ spring.jpa.show-sql=true
 
 6. Error 404 id not found delete note: ![image](https://github.com/user-attachments/assets/61421919-858b-46de-9390-f30acaa83e21)
 
+7. Error not support http method : ![image](https://github.com/user-attachments/assets/d4038dbe-c1b6-4fb0-978e-d7f3cce2104d)
+
+
 
 
 
