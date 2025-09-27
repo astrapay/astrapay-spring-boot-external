@@ -1,0 +1,17 @@
+<div class="card" style="padding:12px;">
+  <h3 style="margin-top:0;">Notes</h3>
+
+  <div *ngIf="loading">Loading...</div>
+  <div *ngIf="!loading && errorMsg" style="color:#c00">{{ errorMsg }}</div>
+
+  <div *ngIf="!loading && !errorMsg && notes.length === 0" style="opacity:.7">
+    No notes yet.
+  </div>
+
+  <ul *ngIf="notes.length > 0" style="list-style:none; padding:0; margin:0;">
+    <li *ngFor="let n of notes" style="display:flex; align-items:center; gap:8px; margin:6px 0;">
+      <span style="flex:1">{{ n.content }}</span>
+      <button (click)="remove(n.id)">Delete</button>
+    </li>
+  </ul>
+</div>
