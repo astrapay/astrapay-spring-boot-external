@@ -1,0 +1,16 @@
+<div class="card" style="padding:12px; margin-bottom:16px;">
+  <h3 style="margin-top:0;">Add Note</h3>
+
+  <textarea
+    [(ngModel)]="content"
+    rows="3"
+    placeholder="Add a note..."
+    style="width:100%; padding:8px; box-sizing:border-box;">
+  </textarea>
+
+  <div style="color:#c00; margin-top:6px;" *ngIf="errorMsg">{{ errorMsg }}</div>
+
+  <button (click)="submit()" [disabled]="isSubmitting" style="margin-top:8px;">
+    {{ isSubmitting ? 'Submitting...' : 'Add' }}
+  </button>
+</div>
