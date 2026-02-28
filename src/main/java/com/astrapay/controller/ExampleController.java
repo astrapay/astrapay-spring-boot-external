@@ -34,7 +34,7 @@ public class ExampleController {
             }
     )
     public ResponseEntity<String> sayHello(@RequestParam String name, @RequestParam String description) {
-        log.info("Incoming hello Request from " + name);
+        log.info("Incoming hello Request from {}", name);
 
         try {
             ExampleDto exampleDto = new ExampleDto();
